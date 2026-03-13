@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script
+      src="https://kit.fontawesome.com/30b6aca2c6.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>Document</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <img src="./assets/BMP_logo.svg" class="logo__img" alt="" />
+        <span id="app__title">Finance Buddy</span>
+      </div>
+      <div class="date__display">
+        <div class="day" id="currentDay">Tuesday</div>
+        <div class="full__date" id="currentDate">03/13/2026</div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="sidebar">
+        <div class="profile">
+          <div class="profile__img"><i class="fa-solid fa-suitcase"></i></div>
+          <div class="profile__name" id="profileName">Richie Buxx</div>
+          <div class="profile__email" id="profileEmail">
+            $tock$@financebuddy.com
+          </div>
+        </div>
+        <div class="sidebar__buttons">
+          <button class="sidebar__btn" data-section="section1">
+            <i class="fa-solid fa-list"></i> Project 1
+          </button>
+          <button class="sidebar__btn" data-section="section2">
+            <i class="fa-solid fa-list"></i> Project 2
+          </button>
+          <button class="sidebar__btn" data-section="section3">
+            <i class="fa-solid fa-list"></i> Project 3
+          </button>
+          <button class="sidebar__btn" data-section="section4">
+            <i class="fa-solid fa-list"></i> Project 4
+          </button>
+          <button class="sidebar__btn active" data-section="section5">
+            <i class="fa-solid fa-list"></i> Project 5
+          </button>
+        </div>
+      </div>
+
+      <div class="main__content">
+        <div class="calculator__container">
+          <div class="planner__header">
+            <div class="balance__display">
+              <div class="balance__label">Transaction Balance</div>
+              <div class="balance__amount" id="balanceAmount">$0.00</div>
+              <div class="balance__change" id="balanceChange">
+                No transactions listed this month
+              </div>
+            </div>
+          </div>
+
+          <div class="transactions__container">
+            <div class="transactions__section" data-type="income">
+              <div class="transactions__header">
+                <h3><span class="income__icon"></span>Income</h3>
+                <button class="add-transaction__btn" data-type="income">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+              <div class="transaction__items" id="incomeItems">
+                <div class="transaction__items--placeholder">
+                  <span>No income recorded</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="transactions__section" data-type="expense">
+              <div class="transactions__header">
+                <h3><span class="expense__icon"></span>Expense</h3>
+                <button class="add-transaction__btn" data-type="expense">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+              <div class="transaction__items" id="expenseItems">
+                <div class="transaction__items--placeholder">
+                  <span>No expenses recorded</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-add__section">
+            <h4>Quick Add Transaction</h4>
+            <div class="quick-add__form">
+              <input
+                type="text"
+                id="descriptionInput"
+                placeholder="e.g. Coffee, Paycheck, Groceries"
+              />
+              <input
+                type="number"
+                id="amountInput"
+                placeholder="0.00"
+                step="0.01"
+                min="0"
+              />
+              <select id="transactionType">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+              </select>
+              <button id="quickAddBtn">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
