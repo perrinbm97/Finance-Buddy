@@ -336,7 +336,7 @@ header {
 .transaction__item--delete:hover {
     background-color: rgb(200, 35, 51);
     opacity: 1;
-    transform: scale(1.1);
+    transform: scale(1.05);
 }
 
 /* QUICK ADD SECTION */
